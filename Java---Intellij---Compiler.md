@@ -5,6 +5,7 @@ Resolution -
 * File>Project Structure>SDKs
 
 * File>Project Structure>Modules
+** Make the jave/src blue with Sources
 
 * File>Project Structure>Project
 
