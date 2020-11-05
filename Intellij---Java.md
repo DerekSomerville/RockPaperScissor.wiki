@@ -16,7 +16,7 @@
 
 5.3 SDK set to java 13 or above
 
-6.0 File>Settings>Build Execution Deployment>Compiler>Java Compiler. On a Mac preferences
+6. File>Settings>Build Execution Deployment>Compiler>Java Compiler. On a Mac preferences
 
 6.1 Change the bytecode version to jave version 13 or above
 
