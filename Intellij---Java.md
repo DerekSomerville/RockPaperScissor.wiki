@@ -12,9 +12,11 @@
 
 5.1 Project - Set java SDK version 13 or above
 
-5.2 Modules - Make the java.src blue with Sources
+5.2 Modules Sources - Make the java.src blue with Sources
 
-5.3 SDK set to java 13 or above
+5.3 Modules Paths - Set output path
+
+5.4 SDK set to java 13 or above
 
 6. File>Settings>Build Execution Deployment>Compiler>Java Compiler. On a Mac preferences
 
