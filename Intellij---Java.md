@@ -12,7 +12,7 @@
 
 6. File>Project Structure
 
-6.1 Project - Set java SDK version 13 or above
+6.1 Project - Set java SDK version 13 or above and project level SDK default
 
 6.2 Modules Sources - Make the java.src blue with Sources
 
